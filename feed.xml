@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Kind Garage Doors & Gates Inc. - Driveway Gate Repair News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest driveway gate repair news and tips from Kind Garage Doors & Gates Inc. in Valley Glen, CA.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 10 Jul 2026 20:58:22 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor>service@kindgaragedoorsandgates.com (Kind Garage Doors & Gates Inc.)</managingEditor>
+    <webMaster>service@kindgaragedoorsandgates.com (Kind Garage Doors & Gates Inc.)</webMaster>
+    
+  </channel>
+</rss>
